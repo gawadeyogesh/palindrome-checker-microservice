@@ -2,11 +2,11 @@ using Xunit;
 using Moq;
 using Microsoft.Extensions.Logging;
 using NATS.Client.Core;
-using {{NAMESPACE}}.controllers;
-using {{NAMESPACE}}.services;
-using {{NAMESPACE}}.services.http;
+using palindrome.service.controllers;
+using palindrome.service.services;
+using palindrome.service.services.http;
 
-namespace {{NAMESPACE}}.Tests.Controllers;
+namespace palindrome.service.Tests.Controllers;
 
 public class HealthControllerTests
 {
